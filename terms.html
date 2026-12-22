@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of service · Ember OS</title>
+  <meta name="description" content="The terms for using Ember OS.">
+  <meta name="theme-color" content="#120a08">
+  <meta property="og:title" content="Terms of service · Ember OS">
+  <meta property="og:description" content="The terms for using Ember OS.">
+  <meta property="og:image" content="assets/desktop.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="">EMBER OS</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="download.html">Install guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+        <a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="legal">
+      <h1>Terms of service</h1>
+      <p class="updated">Last updated December 22, 2026</p>
+
+      <div class="summary">
+        <p><b>The short version</b></p>
+        <ul>
+          <li>Ember OS is free to use, copy and share.</li>
+          <li>It comes as-is, without any warranty. Keep backups of anything important.</li>
+          <li>The apps included in Ember OS keep their own licenses and terms.</li>
+        </ul>
+      </div>
+
+      <h2>1. Accepting these terms</h2>
+      <p>By downloading or using Ember OS, its apps (including Ember Control Center, Ember Share, Ember Backup and Ember Camera) or this website, you agree to these terms. If you don't agree, please don't use them.</p>
+
+      <h2>2. Your license to use Ember OS</h2>
+      <p>Ember OS is free. You may download, use, copy and share it for personal or commercial purposes. Ember OS is built from open-source software, mainly Arch Linux and KDE Plasma. Each part is covered by its own license (such as the GNU GPL), and nothing in these terms limits the rights those licenses give you. Ember's own apps are released under the GNU General Public License, version 3 or later.</p>
+
+      <h2>3. Software from other people</h2>
+      <p>Ember OS includes or can download software made by others, for example Firefox, Chromium, Steam, Proton and apps from Flathub. That software is provided under its own licenses and terms, which you accept when you use it. Some of it, such as Steam, isn't open source. We aren't responsible for software or services made by others.</p>
+
+      <h2>4. Google Drive backups</h2>
+      <p>Ember Backup connects to your own Google account and stores backups in your own Google Drive. Your use of Google Drive is covered by <a href="https://policies.google.com/terms">Google's Terms of Service</a>. How Ember Backup handles your data is described in our <a href="privacy.html">privacy policy</a>. You're responsible for keeping your Google account secure and for the space your backups use.</p>
+
+      <h2>5. Your responsibilities</h2>
+      <ul>
+        <li>Keep your password safe. Your saved files are encrypted and <b>can't be recovered</b> without it, by anyone.</li>
+        <li>Writing Ember OS to a USB stick erases everything already on that stick.</li>
+        <li>Use Ember OS only in ways that are legal where you live, and respect the rights of others.</li>
+        <li>Don't use Ember OS to get into computers, networks or accounts you aren't allowed to access.</li>
+      </ul>
+
+      <h2>6. No warranty</h2>
+      <p>Ember OS is provided <b>“as is” and “as available”</b>, without warranties of any kind, either express or implied, including warranties of merchantability, fitness for a particular purpose and non-infringement. We don't promise that Ember OS will be free of errors, work on every computer, or never lose data.</p>
+
+      <h2>7. Limitation of liability</h2>
+      <p>To the fullest extent the law allows, the Ember OS project and its contributors aren't liable for any damages arising from using or being unable to use Ember OS, including lost data, lost profits or damage to hardware, even if we were told such damage was possible. Some places don't allow these limits, so they may not fully apply to you.</p>
+
+      <h2>8. Trademarks</h2>
+      <p>“Ember OS” and the flame logo identify this project. Arch Linux, KDE, Plasma, Steam, Google, Google Drive, Android and Quick Share are trademarks of their respective owners. Ember OS is not affiliated with or endorsed by them.</p>
+
+      <h2>9. Changes to these terms</h2>
+      <p>We may update these terms. When we do, we'll change the date at the top. Using Ember OS after a change means you accept the new terms.</p>
+
+      <h2>10. Contact</h2>
+      <p>Questions? Open an issue at <a href="https://github.com/emberos/emberos.github.io/issues">github.com/emberos/emberos.github.io/issues</a>.</p>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Ember OS. Built on Arch Linux and KDE Plasma. Not affiliated with Arch Linux, KDE, Valve or Google.</span>
+      <nav>
+        <a href="download.html">Install guide</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="https://github.com/emberos/emberos.github.io/issues">Report a problem</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
+    t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember OS · Your whole computer on a USB stick</title>
+  <meta name="description" content="Ember OS is a fast, private operating system that runs from a USB stick and leaves Windows untouched.">
+  <meta name="theme-color" content="#120a08">
+  <meta property="og:title" content="Ember OS · Your whole computer on a USB stick">
+  <meta property="og:description" content="Ember OS is a fast, private operating system that runs from a USB stick and leaves Windows untouched.">
+  <meta property="og:image" content="assets/desktop.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="">EMBER OS</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="download.html">Install guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-logo" src="assets/logo.png" alt="Ember OS logo">
+        <span class="eyebrow">Version 2.1.2 · Free</span>
+        <h1>Your whole computer,<br><span class="grad">on a USB stick.</span></h1>
+        <p class="lead">Ember OS is a fast, good-looking operating system that runs straight from a USB stick.
+          Plug it in, start it up, and get a full desktop for browsing, gaming and everyday work.
+          Unplug it and your PC goes back to Windows, untouched.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Download Ember OS 2.1.2</a>
+          <a class="btn" href="download.html">How to install</a>
+        </div>
+        <p class="meta">For 64-bit PCs · needs a USB stick of 16 GB or more · about 3 GB download</p>
+        <img class="shot" src="assets/desktop.jpg" alt="The Ember OS desktop: a glowing flame logo on a dark background with floating embers" width="1280" height="800">
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Everything you need, nothing on your hard drive</h2>
+          <p>Ember OS carries your apps, files and settings with you, and keeps them locked behind your password.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon" aria-hidden="true">🔒</div><h3>Locked and private</h3>
+            <p>Everything you save on the stick is encrypted. Ember OS asks for your password before it even starts.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🛡️</div><h3>Leaves Windows alone</h3>
+            <p>Your computer's own drive is locked read-only, so Ember OS can't change Windows or your files there.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">⚡</div><h3>Fast on any PC</h3>
+            <p>A tuned Linux kernel and Turbo mode, which loads the whole system into memory for extra speed.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">🎮</div><h3>Ready for games</h3>
+            <p>Steam and Proton come built in, plus controller support, GameMode and a performance overlay.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">📱</div><h3>Phone to PC</h3>
+            <p>Send photos and files from your Android phone with Quick Share. Ember OS shows up as “EmberOS”.</p></div>
+          <div class="card"><div class="icon" aria-hidden="true">☁️</div><h3>One-click backup</h3>
+            <p>Back up your files, settings and app list to your own Google Drive, then restore them on any stick.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="feature">
+          <div class="feature-text">
+            <span class="tag">Ember Control Center</span>
+            <h3>All your settings in one place</h3>
+            <p>Turn on Turbo mode, lock or unlock the Windows drive, switch the firewall, change your password, manage backups and check the health of your system, all from one window.</p>
+          </div>
+          <img src="assets/control-center.jpg" alt="The Security page in Ember Control Center" loading="lazy" width="1000" height="700">
+        </div>
+
+        <div class="feature flip">
+          <div class="feature-text">
+            <span class="tag">Ember Share</span>
+            <h3>Send from your phone in seconds</h3>
+            <p>On Android, tap Share, then Quick Share, and pick EmberOS. Ember OS asks before accepting anything and shows the same code as your phone, so you know it's really you.</p>
+            <ul><li>Photos, videos and any file type</li><li>Links open in the browser, text goes to the clipboard</li><li>Works on your home Wi-Fi, nothing goes through the internet</li></ul>
+          </div>
+          <img class="narrow" src="assets/share.jpg" alt="Ember Share asking to accept two photos from a phone, with a matching code" loading="lazy" width="460" height="560">
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <span class="tag">Ember Backup</span>
+            <h3>Your files, safe in your own Google Drive</h3>
+            <p>One button saves your home folder and app list into a folder called “Ember OS Backups” in <b>your</b> Google Drive. Ember OS can only see the files it creates there, nothing else.</p>
+          </div>
+          <img src="assets/backup.jpg" alt="The Backup page in Ember Control Center" loading="lazy" width="1000" height="700">
+        </div>
+
+        <div class="feature flip">
+          <div class="feature-text">
+            <span class="tag">Gaming pack</span>
+            <h3>Play your Steam library</h3>
+            <p>PlayStation, Xbox and Switch Pro controllers work over USB or Bluetooth. Proton-GE installs itself for extra game support, and a quick switch shows FPS and temperatures in every game.</p>
+          </div>
+          <img src="assets/gaming.jpg" alt="The Gaming page in Ember Control Center" loading="lazy" width="1000" height="700">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="band">
+          <h2>Try it tonight</h2>
+          <p>Download the image, write it to a USB stick with Rufus, and start your PC from it. It takes about 15 minutes, and Windows stays exactly as it was.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Download Ember OS</a>
+            <a class="btn" href="download.html">Read the install guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Ember OS. Built on Arch Linux and KDE Plasma. Not affiliated with Arch Linux, KDE, Valve or Google.</span>
+      <nav>
+        <a href="download.html">Install guide</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="https://github.com/emberos/emberos.github.io/issues">Report a problem</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
+    t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Ember OS</title>
+  <meta name="description" content="Download Ember OS and put it on a USB stick in 5 steps.">
+  <meta name="theme-color" content="#120a08">
+  <meta property="og:title" content="Download Ember OS">
+  <meta property="og:description" content="Download Ember OS and put it on a USB stick in 5 steps.">
+  <meta property="og:image" content="assets/desktop.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="">EMBER OS</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="download.html" aria-current="page">Install guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:24px">
+      <div class="wrap">
+        <span class="eyebrow">Install guide</span>
+        <h1>Get <span class="grad">Ember OS</span></h1>
+        <p class="lead">Ember OS installs onto a USB stick, not your computer. Your PC keeps Windows exactly as it is.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:24px">
+      <div class="wrap">
+        <div class="dl-box">
+          <div class="card dl-main">
+            <h2 style="margin:0">Ember OS 2.1.2</h2>
+            <p>The download comes in a few parts, plus a small file that joins them into one image and checks it isn't damaged.</p>
+            <div><a class="btn btn-primary" href="https://github.com/emberos/emberos.github.io/releases/latest">Go to the download</a></div>
+            <p style="font-size:14px">SHA-256 of <code>ember-os-2.1.2-usb.img</code>:</p>
+            <div class="hash">0898e6213d7539db55548de96d181e66f813997ddff4ec1ef9dd4261d41d888e</div>
+          </div>
+          <div class="card">
+            <h3>What you need</h3>
+            <ul class="spec">
+              <li>Computer <b>64-bit PC with UEFI</b></li>
+              <li>Memory <b>4 GB (8 GB+ recommended)</b></li>
+              <li>USB stick <b>16 GB or more (USB 3 is faster)</b></li>
+              <li>Download <b>about 3 GB</b></li>
+              <li>Writer app <b>Rufus (free, Windows)</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:12px">
+      <div class="wrap">
+        <div class="section-head"><h2>Install in 5 steps</h2></div>
+        <ol class="steps">
+          <li><h3>Download every file</h3>
+            <p>On the download page, save all the <code>.part</code> files and the <code>join-ember</code> file into the same folder, for example Downloads.</p></li>
+          <li><h3>Join the parts</h3>
+            <p>Double-click the <code>join-ember</code> file. It builds <code>ember-os-2.1.2-usb.img</code>, checks it, and removes the parts. If it says the check failed, download the parts again.</p></li>
+          <li><h3>Write it to your USB stick</h3>
+            <p>Open <a href="https://rufus.ie">Rufus</a>, pick your USB stick, click <b>Select</b> and choose the <code>.img</code> file, then click <b>Start</b>. If Rufus asks, choose <b>DD image mode</b>.</p>
+            <ul><li>This erases everything on the USB stick, so copy off anything you need first.</li></ul></li>
+          <li><h3>Start your PC from the stick</h3>
+            <p>Restart with the stick plugged in and press your PC's boot menu key while it starts. It's usually <kbd>F12</kbd>, <kbd>F9</kbd>, <kbd>F11</kbd> or <kbd>Esc</kbd>. Pick the USB stick.</p>
+            <ul><li>If it won't start, turn off Secure Boot in your PC's firmware settings (BIOS).</li></ul></li>
+          <li><h3>Set up and change your password</h3>
+            <p>The first start sets up your locked save area, which takes about a minute. After that, Ember OS asks for your password every time it starts. It begins as <code>ember</code>: change it in <b>Ember Control Center → Security</b>.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section style="padding-top:12px">
+      <div class="wrap">
+        <div class="section-head"><h2>Questions</h2></div>
+        <details><summary>Will this change Windows or my files?</summary>
+          <p>No. Ember OS runs entirely from the USB stick and keeps your computer's own drive locked read-only. Unplug the stick and restart to go back to Windows.</p></details>
+        <details><summary>I forgot my password. Can I get my files back?</summary>
+          <p>No. Your saved files are encrypted with your password and nobody, including us, can unlock them without it. Use Ember Backup regularly so you always have a copy. To start fresh, write the image to the stick again.</p></details>
+        <details><summary>How do I get to recovery mode?</summary>
+          <p>Hold <kbd>Space</kbd> while Ember OS starts to show the boot menu, then pick <b>Ember OS recovery</b>. It uses safe graphics and doesn't open your saved files.</p></details>
+        <details><summary>How do I connect Google Drive for backups?</summary>
+          <p>Open Ember Control Center → Backup and click <b>Connect Google Drive</b>. Sign in with your Google account and allow access. Ember OS can only see the files it creates in your Drive. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
+        <details><summary>Does it work on Mac?</summary>
+          <p>Ember OS is made for regular PCs with Intel or AMD processors. Apple Silicon Macs aren't supported.</p></details>
+        <div class="note" style="margin-top:28px"><b>Found a problem?</b> Tell us on the <a href="https://github.com/emberos/emberos.github.io/issues">issues page</a>. Please say what PC you have and what happened.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Ember OS. Built on Arch Linux and KDE Plasma. Not affiliated with Arch Linux, KDE, Valve or Google.</span>
+      <nav>
+        <a href="download.html">Install guide</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="https://github.com/emberos/emberos.github.io/issues">Report a problem</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.querySelector('.menu-toggle'), n = document.getElementById('nav');
+    t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+  </script>
+</body>
+</html>
