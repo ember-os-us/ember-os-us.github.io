@@ -1,6 +1,6 @@
 # Ember OS website
 
-The website for Ember OS, hosted with GitHub Pages at https://emberos.github.io
+The website for Ember OS, hosted with GitHub Pages at https://ember-os-us.github.io
 
 - `index.html`: home page
 - `download.html`: downloads and the list of releases (built from `releases.js`)
