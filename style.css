@@ -256,3 +256,32 @@ details p, details ul { color: var(--muted); margin: 0 0 16px; }
   .steps > li { padding: 70px 20px 20px; }
   .steps > li::before { top: 20px; left: 20px; }
 }
+
+/* ---------- Downloads ---------- */
+.release-latest { display: flex; flex-direction: column; gap: 12px; }
+.release-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.release-head h2 { margin: 0; }
+.badge { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 3px 10px; border-radius: 999px; background: var(--card-2); border: 1px solid var(--line); color: var(--muted); vertical-align: middle; }
+.badge-hot { background: rgba(255, 122, 26, 0.15); border-color: rgba(255, 122, 26, 0.5); color: var(--accent-2); }
+.file { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-2); }
+.file.soon { opacity: 0.7; }
+.file-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.file-hint { color: var(--muted); font-size: 15px; }
+.file-meta { color: var(--dim); font-size: 14px; margin: 0; word-break: break-all; }
+.file .hash { font-size: 12px; margin-top: 4px; }
+.file .btn { flex-shrink: 0; }
+.btn.disabled { opacity: 0.6; cursor: default; pointer-events: none; }
+.release-list { display: grid; gap: 12px; max-width: 860px; margin: 0 auto; }
+details.release { padding: 0; }
+details.release > summary { display: flex; align-items: center; gap: 12px; padding: 16px 20px; }
+details.release .rv { font-weight: 700; color: var(--text); }
+details.release .rd { margin-left: auto; color: var(--dim); font-size: 14px; }
+.release-body { padding: 0 20px 18px; display: grid; gap: 10px; }
+.changes { color: var(--muted); margin: 0 0 6px; padding-left: 20px; }
+.changes li { margin: 4px 0; }
+@media (max-width: 640px) {
+  .file { flex-direction: column; align-items: stretch; }
+  .file .btn { text-align: center; }
+}
+.file-info .badge { align-self: flex-start; }
+.file .btn { justify-content: center; }
